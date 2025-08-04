@@ -1,0 +1,23 @@
+{
+  "name": "amrithnath-portfolio",
+  "version": "1.0.0",
+  "description": "Full-stack portfolio website for Amrithnath - MERN Developer",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "keywords": ["portfolio", "react", "nodejs", "express", "mongodb"],
+  "author": "Amrithnath",
+  "license": "MIT"
+} 
